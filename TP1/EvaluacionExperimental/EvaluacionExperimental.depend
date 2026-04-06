@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1775056819 source:c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\tp1\evaluacionexperimental\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+

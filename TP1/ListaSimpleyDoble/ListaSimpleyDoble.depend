@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1775001778 source:c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\tp1\listasimpleydoble\main.c
+	<stdio.h>
+	<stdlib.h>
+	"Simple.c"
+	"Doble.c"
+
+1774996774 c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\tp1\listasimpleydoble\simple.c
+	<stdio.h>
+	<stdlib.h>
+
+1775050833 c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\tp1\listasimpleydoble\doble.c
+	<stdio.h>
+	<stdlib.h>
+
